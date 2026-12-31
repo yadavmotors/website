@@ -6,9 +6,9 @@
 export const SITE_DATA = {
   // Google Review Stats
   googleReviews: {
-    count: 207,
+    count: 241,
     rating: 4.9,
-    displayCount: "207+", // Used for "207+ Reviews" labels
+    displayCount: "241+", // Used for "241+ Reviews" labels
   },
   
   // Experience
